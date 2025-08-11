@@ -1,0 +1,29 @@
+body {
+     font-family: arial, sans-serif;
+     margin: 20;
+     padding: 20px;
+     background-image: url(Imges/abstract-pool-water-surface-background-with-sun-light-reflection.jpg)
+}
+
+nav {
+     background-color: #222; 
+     padding: 20px;
+     text-align: center;
+}
+
+section {
+     padding: 50px;
+     border-radius: 100px;
+     background-image: url(Imges/wood-material-background-wallpaper-texture-concept.jpg);
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-position: center;
+     text-align: center;
+     color: rgb(255, 255, 255);
+}
+
+.project {
+     width: 100%;
+     max-width: 300%;
+}
+@media (max-width: 600px) {nav a {display: block; margin: 10px 0;}}
